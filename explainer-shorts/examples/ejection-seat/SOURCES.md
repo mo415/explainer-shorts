@@ -1,0 +1,3 @@
+- Sequence and times: martin-baker.com/ejection-seats (Mk18 test at 450 knots): canopy jettison by 2 rocket motors; 0.1 s seat up the guide rails; under-seat rocket ignites; drogue stabilises; 0.5 s occupant clear of the aircraft; 1.0 s drogue released and main parachute deployed; 1.5 s seat detaches; 2.0 s main parachute full. Times count from seat initiation.
+- Works from a parked jet (zero-zero), leg retractors, gun plus rocket: en.wikipedia.org/wiki/Ejection_seat
+- Wording: "half a second" and "two seconds" are from seat initiation, right after the handle is pulled. Say so in the description.
